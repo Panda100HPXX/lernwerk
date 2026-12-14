@@ -1,0 +1,12 @@
+{
+  "name": "lernwerk-tools",
+  "private": true,
+  "description": "Baut die Anthropic-SDK als eine Datei fuer den Browser (vendor/anthropic.mjs).",
+  "scripts": {
+    "vendor": "esbuild vendor-entry.js --bundle --format=esm --platform=browser --minify --outfile=../vendor/anthropic.mjs"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "esbuild": "^0.28.2"
+  }
+}
