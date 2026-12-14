@@ -2,7 +2,9 @@
 # Aufruf:  powershell -NoProfile -ExecutionPolicy Bypass -File tools\publish.ps1
 # Voraussetzung: einmalig "gh auth login" ausgefuehrt.
 
-$ErrorActionPreference = "Stop"
+# "Continue": Windows PowerShell 5.1 wertet sonst jede Fehlerausgabe von gh/git als Abbruch.
+# Fehler werden unten ueber $LASTEXITCODE geprueft.
+$ErrorActionPreference = "Continue"
 $gh = "C:\Program Files\GitHub CLI\gh.exe"
 $repoName = "lernwerk"
 $root = Split-Path -Parent $PSScriptRoot
